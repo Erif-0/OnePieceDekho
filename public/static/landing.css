@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.landing-container {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.video-bg {
+    position:fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    filter: brightness(80%) blur(4px);
+}
+
+.content-container {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.logo {
+    width: min(400px, 70vw);
+    height: auto;
+    margin: 0 auto 30px;
+    display: block;
+}
+.logo:hover {
+    position:sticky;
+    transform: scale(1.1);
+    /* height: auto;
+    margin: 0 auto 30px;
+    display: block; */
+}
+
+.title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    margin-bottom: 1.5rem;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #fff;
+}
+
+.highlight {
+    color: #266bff;
+    font-weight: 800;
+    text-shadow: 0 0 12px rgba(38, 56, 255, 0.5);
+}
+
+.subtext {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    opacity: 0.95;
+    line-height: 1.6;
+    font-weight: 400;
+    color: #f0f0f0;
+}
+
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+.button  {
+    padding: 15px 30px !important;
+    border-radius: 10px;
+    font-weight: 600 !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    min-width: 220px;
+    border: 2px solid transparent;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif !important;
+    letter-spacing: 0.5px;
+    opacity: 1; /* Ensure buttons are fully opaque */
+    cursor: pointer;
+    background: none; /* Override default button background */
+}
+
+/* Primary Button */
+.primary-button {
+    background: #cc2002/* Bright orange color */!important;
+    color: #fff !important; /* White text */
+    border: 2px solid #FF8A65; /* Lighter orange border */
+    box-shadow: 0 4px 20px rgba(207, 40, 3, 0.722); /* Stronger shadow for depth */
+}
+
+/* Secondary Button */
+.secondary-button {
+    background: #477990; /* Bright blue color */
+    color: #fff; /* White text */
+    border: 2px solid #64B5F6; /* Lighter blue border */
+    box-shadow: 0 4px 20px rgba(43, 94, 142, 0.5); /* Stronger shadow for depth */
+}
+
+/* Button Hover Effects */
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.5); /* Darker shadow on hover */
+    filter: brightness(110%); /* Slightly brighten on hover */
+}
+
+/* Button Active Effects */
+.button:active {
+    transform: translateY(1px);
+    filter: brightness(90%); /* Darken on click */
+}
+
+@media (max-width: 768px) {
+    .content-container {
+        padding: 15px;
+    }
+    
+    .title {
+        margin-bottom: 1.2rem;
+    }
+    
+    .subtext {
+        margin-bottom: 1.8rem;
+        font-size: 1.05rem;
+    }
+    
+    .button {
+        width: 100%;
+        max-width: 320px;
+        padding: 16px 24px;
+        font-size: 1.05rem;
+    }
+    
+    .button-container {
+        gap: 10px;
+        margin-top: 25px;
+    }
+}
